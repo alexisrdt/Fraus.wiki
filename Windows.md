@@ -1,6 +1,6 @@
 # Windows
 
-Fraus allows you to create one or multiple windows with the `frCreateWindow` function. The window is stored in a utilitarian struct which is not supposed to be directly used. You should rather use the library's functions, except if you have very specific needs.
+Fraus allows you to create one or multiple windows with the `frCreateWindow` function. The window is stored in a utilitarian struct `FrWindow` which is not supposed to be directly used. You should rather use the library's functions, except if you have very specific needs.
 
 ## Handlers
 
