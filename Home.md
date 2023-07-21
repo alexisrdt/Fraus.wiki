@@ -2,7 +2,7 @@
 
 Fraus is a rendering engine based on Vulkan.
 
-##Multithreading
+## Multithreading
 
 See Fraus' [multithreading library](https://github.com/alexisrdt/Fraus/wiki/Multithreading).
 
