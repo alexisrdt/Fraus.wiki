@@ -103,7 +103,7 @@ FrResult frWaitConditionVariable(FrConditionVariable* pConditionVariable, FrMute
 - `pConditionVariable` must be a valid pointer to a previously initialized `FrConditionVariable`
 - `pMutex` must be a valid pointer to a previously initialized `FrMutex`
 
-When the mutex is unlocked, the calling thread takes ownership of it before switching to the waiting state. It then immediatly unlocks the mutex.
+When the mutex is unlocked, the calling thread takes ownership of it before switching to the waiting state. It then immediatly unlocks the mutex and will unlock it again once it is signaled.
 
 ## Signaling
 
