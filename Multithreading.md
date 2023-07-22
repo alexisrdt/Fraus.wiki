@@ -1,4 +1,4 @@
-Fraus has multithreading capabilities and provides types and functions to do parallel computations.
+Fraus has multithreading capabilities and provides types and functions to do parallel computations. To use them, include `fraus/threads.h` (or `fraus/fraus.h`).
 
 # Thread
 
